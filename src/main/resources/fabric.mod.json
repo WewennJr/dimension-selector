@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "dimension-selector",
+	"version": "${version}",
+	"name": "Dimension Selector",
+	"description": "Choose a Start and a Goal dimension, launch a dimension adventure for everyone, and optionally regenerate the world with a new seed.",
+	"authors": [
+		"wewennjr"
+	],
+	"contact": {
+		"homepage": "https://github.com/wewennjr/dimension-selector",
+		"sources": "https://github.com/wewennjr/dimension-selector",
+		"issues": "https://github.com/wewennjr/dimension-selector/issues"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/dimension-selector/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.wewennjr.dimensionselector.DimensionSelector"
+		],
+		"client": [
+			"fr.wewennjr.dimensionselector.client.DimensionSelectorClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

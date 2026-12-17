@@ -1,0 +1,13 @@
+{
+	"key.categories.dimension-selector": "Dimension Selector",
+	"key.dimension-selector.open": "Open Dimension Selector",
+
+	"message.dimension-selector.error.not_operator": "You must be an operator to use the Dimension Selector.",
+	"message.dimension-selector.error.unknown_dimension": "That dimension is no longer available.",
+	"message.dimension-selector.error.same_dimension": "Start and Goal must be different dimensions.",
+	"message.dimension-selector.error.missing_dimensions": "Choose both a Start and a Goal dimension first.",
+	"message.dimension-selector.error.reset_failed": "Could not schedule the world regeneration. Check the server log.",
+	"message.dimension-selector.error.run_active": "Adventure active — hold Stop run for 3 seconds first.",
+
+	"message.dimension-selector.notice.world_reset_scheduled": "World regeneration scheduled — restart the server to play the new world."
+}
